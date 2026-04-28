@@ -1,0 +1,11 @@
+{
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/:path((?!_next/static/).)*",
+      "destination": "/index.html"
+    }
+  ]
+}
